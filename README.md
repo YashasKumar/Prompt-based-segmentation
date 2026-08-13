@@ -1,4 +1,4 @@
-# Text-Prompted Segmentation for Drywall QA
+# Text-Prompted Segmentation for Drywall
 ### A Two-Stage YOLO + SAM Pipeline for Defect Detection
 
 ---
